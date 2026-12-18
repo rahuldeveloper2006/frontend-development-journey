@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form in Html</title>
+</head>
+
+<body>
+    <h1>Form in Html</h1>
+    <!-- Now we learn different types of html form in ditails -->
+    <form action="/process.php">
+        <label for="name">Name :</label>
+        <input type="text" name="userName" id="name">
+        <!-- "for" link with "id" it is use-when we select name text then the table automatically selected
+  -->
+        <br><br>
+        <label for="phno">Phone_number</label>
+        <input type="tel" name="PhNumber" id="phno">
+        <br><br>
+        <label for="age">Age</label>
+        <input type="number" name="age" id="age">
+        <br><br>
+        <label for="male">Male</label>
+        <input type="radio" name="gender" id="male" value="male">
+        <label for="feamle">FeMale</label>
+        <input type="radio" name="gender" id="female" value="male">
+        <label for="others">others</label>
+        <input type="radio" name="gender" id="others" value="others">
+
+        <br><br>
+        <label for="email">Email</label>
+        <input type="email" name="emailid" id="email">
+        <br><br>
+        <label for="password">Password</label>
+        <input type="password" name="password" id="password">
+        <br><br>
+        <label for="address">Address:</label>
+        <br>
+        <textarea name="address" id="address" rows="6" cols="20"></textarea>
+        <br><br>
+        <label for="lan">select language</label>
+        <select name="language" id="lan">
+            <option value="odia">Odia</option>
+            <option value="hindi">Hindi</option>
+            <option value="english">English</option>
+            <option value="marathi">Marathi</option>
+        </select>
+        <br><br>
+        <label for="course1">C++</label>
+        <input type="checkbox" name="course" id="course1" value="c++">
+        <label for="course2">Python</label>
+        <input type="checkbox" name="course" id="course2" value="python">
+        <label for="course3">Java</label>
+        <input type="checkbox" name="course" id="course3" value="java">
+        <br><br>
+        <label for="date">Dob</label>
+        <input type="date" name="dob" id="date">
+        <br><br>
+        <button type="submit">Register</button>
+        <button type="reset">Clear</button>
+        <input type="submit" value="Register">
+    </form>
+</body>
+
+</html>
